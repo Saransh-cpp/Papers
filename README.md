@@ -18,18 +18,16 @@
 │   └── cuda
 ├── machine_learning
 │   ├── computer_vision
+│   │   ├── depth_estimation
+│   │   │   ├── algorithm
+│   │   │   └── dataset
 │   │   ├── diffusion
 │   │   │   └── quantization
+│   │   ├── gaze_following
 │   │   ├── gaze_tracking
 │   │   │   ├── algorithm
 │   │   │   │   ├── VLM
 │   │   │   │   ├── calibration-free
-│   │   │   │   │   ├── emphasis_techniques
-│   │   │   │   │   ├── interactions
-│   │   │   │   │   ├── other_devices
-│   │   │   │   │   ├── others
-│   │   │   │   │   ├── saliency
-│   │   │   │   │   └── smooth_pursuit
 │   │   │   │   └── efficient
 │   │   │   ├── dataset
 │   │   │   └── review
@@ -39,6 +37,13 @@
 │   └── natural_language_processing
 │       └── LLM
 │           └── quantization
+├── multiprocessor_architecture
+│   ├── caches
+│   └── cloud_native
+│       ├── accelerator
+│       ├── cpu
+│       ├── memory
+│       └── networks
 ├── research_software_engineering
 │   ├── astro
 │   ├── batteries
